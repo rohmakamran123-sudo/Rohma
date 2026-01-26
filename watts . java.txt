@@ -1,0 +1,28 @@
+
+
+
+
+
+
+import java.util.Scanner;
+
+public class PowerCalculator {
+    public static void main(String[] args) {
+        Scanner sc = new Scanner(System.in);
+
+        
+        System.out.print("Enter voltage (in volts): ");
+        double voltage = sc.nextDouble();
+
+        
+        System.out.print("Enter current (in amperes): ");
+        double current = sc.nextDouble();
+
+        
+        double power = voltage * current;
+
+        System.out.println("Power = " + power + " watts");
+
+        sc.close();
+    }
+}

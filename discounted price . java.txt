@@ -1,0 +1,29 @@
+
+
+
+
+
+
+import java.util.Scanner;
+
+public class DiscountedPriceCalculator {
+    public static void main(String[] args) {
+        Scanner sc = new Scanner(System.in);
+
+        // Input original price
+        System.out.print("Enter the original selling price: ");
+        double originalPrice = sc.nextDouble();
+
+        // Input discount percentage
+        System.out.print("Enter the discount percentage: ");
+        double discountPercentage = sc.nextDouble();
+
+        // Calculate discounted price
+        double discountedPrice = originalPrice - (originalPrice * discountPercentage / 100);
+
+        // Output result
+        System.out.println("Discounted selling price = " + discountedPrice);
+
+        sc.close();
+    }
+}

@@ -1,0 +1,29 @@
+
+
+
+
+
+import java.util.Scanner;
+
+public class TrapeziumArea {
+    public static void main(String[] args) {
+        Scanner sc = new Scanner(System.in);
+
+        
+        System.out.print("Enter the length of first parallel side: ");
+        double side1 = sc.nextDouble();
+
+        System.out.print("Enter the length of second parallel side: ");
+        double side2 = sc.nextDouble();
+
+       
+        System.out.print("Enter the height of the trapezium: ");
+        double height = sc.nextDouble();
+
+        double area = 0.5 * (side1 + side2) * height;
+
+        System.out.println(area);
+
+        sc.close();
+    }
+}
